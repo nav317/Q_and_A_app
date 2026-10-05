@@ -47,13 +47,18 @@ Interactive Docs: http://localhost:8000/docs
 
 # Frontend Implementation & Setup
 Navigate to the frontend directory:
-cd frontend
 
 Install Node Dependencies:
 npm install
 
 Create .env.local file
 NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+
+To create a new project with tailwind CSS
+npx create-next-app@latest q_and_a_app --typescript --tailwind --app
+
+Replace the Code Components of 
+/app/page.tsx with the one provided in the repository
 
 Start Development Server:
 npm run dev 
